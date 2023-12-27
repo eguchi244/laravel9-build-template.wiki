@@ -1,1 +1,1 @@
-Welcome to the Laravel9-TestPJ wiki!
+Welcome to the laravel9-build-template wiki!
